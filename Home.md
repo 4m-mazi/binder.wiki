@@ -7,3 +7,5 @@ Welcome to the binder wiki!
 ## 何を作るか
 
 昔はやった可愛いプロフィール朝を自分で作れるサービスのOSS
+
+## なぜ作るか
